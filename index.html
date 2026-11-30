@@ -6,145 +6,177 @@
     <link rel="icon" href="assets/favicon.png" sizes="any" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Quattrocento:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
     <title>Shelden Rattray</title>
 </head>
-<body class="animate">
-    <div class="contents">
-        <a href="blogs.html" class="top-nav-link">blog</a>
-    <section id="home">
-        <img src="assets/portrait.png" class="profile-picture">
-        <br>
+<body>
+    <main class="page-shell">
+        <header class="site-header g-reveal" style="--step: 0;">
+            <h1 class="site-name">Shelden Rattray</h1>
+            <p class="site-role">CS @ GSU</p>
+        </header>
 
-        <p class="section-title">
-            Hey, I'm Shel.
-        </p>
+        <div class="bio">
+            <p class="g-reveal" style="--step: 1;">
+                I build things on the internet. I'm a software developer studying Computer Science at Georgia State University.
+            </p>
+            <p class="g-reveal" style="--step: 2;">
+                Outside of work, I spend my time studying system design, reading 10 pages daily (currently <a href="https://www.goodreads.com/book/show/6182865" target="_blank" rel="noopener noreferrer">Thinking for a Change</a>), shooting street photography, and playing guitar. I live in Atlanta, Georgia.
+            </p>
+            <p class="g-reveal" style="--step: 3;">
+                Say hi by <a href="mailto:shelden.rattray1@gmail.com">email</a> if you'd like to work with me or just chat. I'm also on <a href="https://www.linkedin.com/in/shelden-rattray" target="_blank" rel="noopener noreferrer">LinkedIn</a>, <a href="https://x.com/craigsroom" target="_blank" rel="noopener noreferrer">X</a>, and <a href="https://www.github.com/sheldenr" target="_blank" rel="noopener noreferrer">GitHub</a>. Here's my <a href="assets/resume-current.pdf" target="_blank" rel="noopener noreferrer">résumé</a>.
+            </p>
+        </div>
 
-        <p>
-	I am a <span class="italic">software developer</span> based in Atlanta, GA. This site is meant to be a home to my own ideas, <a href="https://www.github.com/sheldenr" target="_blank">projects</a> and thoughts. Here is my <a href="assets/resume-current.pdf" target="_blank" class="highlight">resume</a> if you're interested. I'm currently building <a href="https://www.polysia.app/" target="_blank">Polysia</a> to help myself and others learn Mandarin, check it out. 
-        </p>
-
-    </section>
-
-    <section id="me">
-        <p class="sub-section-title">
-            Me
-        </p>
-        <p>
-            My time recently has gone into studying system design, reading, (I gave myself the task of reading 10 pages daily) street photography and making music on guitar. I'm currently reading <a href="https://www.goodreads.com/book/show/6182865" target="_blank">Thinking for a Change</a> by John C. Maxwell. I tend to think a bit too much and I enjoy writing it down in some form to review, so I will have some <a href="blogs.html">blog posts here</a>. Feel free to read if you ever get bored.
-        </p>
-    </section>
-
-    <section id="experience">
-        <p class="sub-section-title">
-            Experience
-        </p>
-        <div class="blog-post-description">
-            <div class="blog-list">
-                <div class="left-align">
-                    <span class="bold" style="color: var(--title-text);">Fiserv</span> — Cloud Platform Engineer Intern
+        <section class="editorial-section" aria-label="Work">
+            <h2 class="editorial-heading g-reveal" style="--step: 4;">Work</h2>
+            <div class="editorial-list">
+                <div class="editorial-row g-reveal" style="--step: 5;">
+                    <span class="row-year">2026</span>
+                    <div class="row-title-group">
+                        <a href="assets/resume-current.pdf" target="_blank" rel="noopener noreferrer" class="row-title-link">Fiserv</a>
+                    </div>
+                    <span class="row-meta">Cloud Platform Engineer Intern</span>
                 </div>
-                <p class="right-align">Jun - Aug 2026</p>
-            </div>
-        </div>
-        <div class="blog-post-description">
-            <div class="blog-list">
-                <div class="left-align">
-                    <span class="bold" style="color: var(--title-text);">CuesHub</span> — Software Engineer Intern
+
+                <div class="editorial-row g-reveal" style="--step: 6;">
+                    <span class="row-year">2025</span>
+                    <div class="row-title-group">
+                        <a href="assets/resume-current.pdf" target="_blank" rel="noopener noreferrer" class="row-title-link">CuesHub</a>
+                    </div>
+                    <span class="row-meta">Software Engineer Intern</span>
                 </div>
-                <p class="right-align">Jun - Aug 2025</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="contact">
-        <p class="sub-section-title">
-            Contact
-        </p>
-        <div class="contact-list">
-            <a class="project-header" href="mailto:shelden.rattray1@gmail.com">
-                <span class="project-name">Email <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </a>
-            <a class="project-header" href="https://x.com/craigsroom" target="_blank">
-                <span class="project-name">X <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </a>
-            <a class="project-header" href="https://www.github.com/sheldenr" target="_blank">
-                <span class="project-name">GitHub <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </a>
-            <a class="project-header" href="https://www.linkedin.com/in/shelden-rattray" target="_blank">
-                <span class="project-name">LinkedIn <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </a>
-        </div>
-    </section>
-
-    <section id="projects">
-        <p class="sub-section-title">
-            Featured Projects
-        </p>
-
-        <div class="projects-grid">
-            <div class="project-card">
-                <a href="https://www.polysia.app/" target="_blank" class="project-card-link">
-                    <div class="project-card-content">
-                        <span class="project-name">Polysia <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                        <p class="project-card-description">Learn Chinese with stories you can understand. Polysia has stories you can read at your level at a reasonable price.</p>
-                        <div class="project-tech-list">React, PostgreSQL, Firebase</div>
+        <section class="editorial-section" aria-label="Projects">
+            <h2 class="editorial-heading g-reveal" style="--step: 7;">Projects</h2>
+            <div class="editorial-list">
+                <div class="editorial-row g-reveal" style="--step: 8;">
+                    <span class="row-year">2026</span>
+                    <div class="row-title-group">
+                        <a href="https://www.polysia.app/" target="_blank" rel="noopener noreferrer" class="row-title-link">Polysia</a>
+                        <span class="row-status">ongoing</span>
                     </div>
-                    <img src="assets/polysia.png" class="project-card-image" alt="Polysia Preview">
-                </a>
-            </div>
+                    <span class="row-meta">Mandarin learning</span>
+                </div>
 
-            <div class="project-card">
-                <a href="https://sheldenr.github.io/sonus/" target="_blank" class="project-card-link">
-                    <div class="project-card-content">
-                        <span class="project-name">Sonus <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                        <p class="project-card-description">A simple white noise generator to mask surrounding sound and enhance focus.</p>
-                        <div class="project-tech-list">JavaScript, Web Audio API</div>
+                <div class="editorial-row g-reveal" style="--step: 9;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="https://www.vrtueproject.org/" target="_blank" rel="noopener noreferrer" class="row-title-link">VRTUE</a>
+                        <span class="row-status">ongoing</span>
                     </div>
-                    <img src="assets/sonus.png" class="project-card-image" alt="Sonus Preview">
-                </a>
-            </div>
+                    <span class="row-meta">Black tech directory</span>
+                </div>
 
-            <div class="project-card">
-                <a href="https://www.vrtueproject.org/" target="_blank" class="project-card-link">
-                    <div class="project-card-content">
-                        <span class="project-name">VRTUE <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                        <p class="project-card-description">A premier showcase and curated directory highlighting exceptional Black talent in the tech industry.</p>
+                <div class="editorial-row g-reveal" style="--step: 10;">
+                    <span class="row-year">2025</span>
+                    <div class="row-title-group">
+                        <a href="https://sheldenr.github.io/sonus/" target="_blank" rel="noopener noreferrer" class="row-title-link">Sonus</a>
                     </div>
-                    <img src="assets/vrtue-v2.png" class="project-card-image" alt="VRTUE Preview">
-                </a>
-            </div>
+                    <span class="row-meta">White noise focus tool</span>
+                </div>
 
-            <div class="project-card">
-                <a href="https://github.com/sheldenr/osu-pp-calculator" target="_blank" class="project-card-link">
-                    <div class="project-card-content">
-                        <span class="project-name">Performance Calculator <svg class="project-link-icon" width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H9V7M9 1L3.5 6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-                        <p class="project-card-description">A Chrome extension with 10k+ active installs, providing real-time performance metrics and stats calculations for the popular rhythm game "osu!".</p>
-                        <div class="project-tech-list">JavaScript, Manifest V3</div>
+                <div class="editorial-row g-reveal" style="--step: 11;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="https://github.com/sheldenr/osu-pp-calculator" target="_blank" rel="noopener noreferrer" class="row-title-link">Performance Calculator</a>
                     </div>
-                    <img src="assets/extension-preview-v2.png" class="project-card-image" alt="Performance Calculator Preview">
-                </a>
+                    <span class="row-meta">osu! Chrome extension</span>
+                </div>
             </div>
-        </div>
-    </section>
-        
-    </div>
+        </section>
 
-    <div class="signature-container">
+        <section class="editorial-section" aria-label="Notes">
+            <h2 class="editorial-heading g-reveal" style="--step: 12;">Notes</h2>
+            <div class="editorial-list">
+                <div class="editorial-row g-reveal" style="--step: 13;">
+                    <span class="row-year">2026</span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/04-28-26-21.html" class="row-title-link">Only 4% of YC Founders Are Black?</a>
+                    </div>
+                    <span class="row-meta">04/28</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 14;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/04-11-26-22.html" class="row-title-link">Why are so many businesses not marketing for LLMs?</a>
+                    </div>
+                    <span class="row-meta">04/11</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 15;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/03-30-26-02.html" class="row-title-link">How I'm intentionally growing my social circle.</a>
+                    </div>
+                    <span class="row-meta">03/30</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 16;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/02-03-26-18.html" class="row-title-link">My recent discoveries regarding habits, routines and addiction.</a>
+                    </div>
+                    <span class="row-meta">02/03</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 17;">
+                    <span class="row-year">2025</span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/12-01-25-13.html" class="row-title-link">Is Software Engineering a collapsing industry?</a>
+                    </div>
+                    <span class="row-meta">12/01</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 18;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/11-10-25-22.html" class="row-title-link">Does creativity exist in software development?</a>
+                    </div>
+                    <span class="row-meta">11/10</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 19;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/10-17-25-13.html" class="row-title-link">My recent judgement on goals, success and hedging opportunities.</a>
+                    </div>
+                    <span class="row-meta">10/17</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 20;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/10-10-25-14.html" class="row-title-link">How detrimental is academic cheating?</a>
+                    </div>
+                    <span class="row-meta">10/10</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 21;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/10-05-25-22.html" class="row-title-link">Abstraction's effects on digital literacy.</a>
+                    </div>
+                    <span class="row-meta">10/05</span>
+                </div>
+
+                <div class="editorial-row g-reveal" style="--step: 22;">
+                    <span class="row-year"></span>
+                    <div class="row-title-group">
+                        <a href="blog-posts/10-05-25-18.html" class="row-title-link">Standing out in a sea of distractions.</a>
+                    </div>
+                    <span class="row-meta">10/05</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="signature-container g-reveal" style="--step: 23;">
         <img src="assets/signature.svg" class="signature-svg" alt="Signature">
     </div>
-
-    <script>
-        document.querySelectorAll(".copyright-year").forEach((element) => {
-             element.textContent = new Date().getFullYear();
-        });
-
-        window.addEventListener('DOMContentLoaded', () => {
-            setTimeout(() => {
-                document.body.classList.add('loaded');
-            }, 50);
-        });
-    </script>
 </body>
 </html>
